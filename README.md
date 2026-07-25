@@ -11,7 +11,7 @@ I'm **S1aX0r**, a Red Teamer focused on **Offensive Security, OSINT, OPSEC, Bug 
 
 I build tools, break systems *(ethically)*, and analyze digital footprints.
 
- **Find weaknesses. Exploit intelligently. Stay invisible.**
+ **Finding weaknesses. Exploiting intelligently. Staying invisible.**
 
 ---
 

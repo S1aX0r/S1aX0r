@@ -23,7 +23,9 @@ S1aX0r — Red Teamer
 ┌──(s1ax0r㉿github)-[~]
 └─$ cat about.txt
 Offensive Security · OSINT · OPSEC · Bug Hunting · Tool Development
-I build tools, break systems (ethically), and analyze digital footprints.
+
+I build tools, hack systems (ethically), and investigate digital footprints.
+
 Finding weaknesses. Exploiting intelligently. Staying invisible.
 ```
 
@@ -36,7 +38,7 @@ Finding weaknesses. Exploiting intelligently. Staying invisible.
 + Building Cloak & Dagger
 + Researching evasion & stealth techniques
 + Mapping attack surfaces
-! Learning: Advanced Exploitation | Python | C++
++ Learning: Advanced Exploitation | Python | C++ | OSINT & OPSEC Frameworks
 ```
 
 <br>
@@ -104,7 +106,6 @@ Finding weaknesses. Exploiting intelligently. Staying invisible.
 user:    s1ax0r
 role:    red_team_operator
 github:  https://github.com/S1aX0r
-collab:  enabled
 focus:   OSINT | Pentesting | OPSEC
 ```
 

@@ -35,7 +35,7 @@ Finding weaknesses. Exploiting intelligently. Staying invisible.
 
 ```diff
 + Developing OSINT & anonymity workflows
-+ Building Cloak & Dagger
++ Building Hounder | Cloak & Dagger
 + Researching evasion & stealth techniques
 + Mapping attack surfaces
 + Learning: Advanced Exploitation | Python | C++ | OSINT & OPSEC Frameworks

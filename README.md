@@ -55,8 +55,11 @@ Finding weaknesses. Exploiting intelligently. Staying invisible.
 <img src="https://img.shields.io/badge/Metasploit-000000?style=for-the-badge&logo=metasploit&logoColor=00FF9C"><br>
 <img src="https://img.shields.io/badge/Burp_Suite-000000?style=for-the-badge&logo=burpsuite&logoColor=00FF9C"><br>
 <img src="https://img.shields.io/badge/Wireshark-000000?style=for-the-badge&logo=wireshark&logoColor=00FF9C"><br>
-<img src="https://img.shields.io/badge/Hashcat-000000?style=for-the-badge&logo=hackthebox&logoColor=00FF9C"><br>
-<img src="https://img.shields.io/badge/John_Ripper-000000?style=for-the-badge&logoColor=00FF9C">
+<img src="https://img.shields.io/badge/Hashcat-000000?style=for-the-badge&logo=hashcat&logoColor=00FF9C"><br>
+<img src="https://img.shields.io/badge/John_Ripper-000000?style=for-the-badge&logoColor=00FF9C"><br>
+<img src="https://img.shields.io/badge/OWASP_ZAP-000000?style=for-the-badge&logo=owasp&logoColor=00FF9C"><br>
+<img src="https://img.shields.io/badge/Nuclei-000000?style=for-the-badge&logoColor=00FF9C"><br>
+<img src="https://img.shields.io/badge/SQLmap-000000?style=for-the-badge&logoColor=00FF9C"><br>
 
 </td>
 <td width="33%" valign="top">
@@ -82,8 +85,10 @@ Finding weaknesses. Exploiting intelligently. Staying invisible.
 <img src="https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=00FF9C"><br>
 <img src="https://img.shields.io/badge/C-000000?style=for-the-badge&logo=c&logoColor=00FF9C"><br>
 <img src="https://img.shields.io/badge/C++-000000?style=for-the-badge&logo=cplusplus&logoColor=00FF9C"><br>
-<img src="https://img.shields.io/badge/PowerShell-000000?style=for-the-badge&logo=powershell&logoColor=00FF9C">
-
+<img src="https://img.shields.io/badge/PowerShell-000000?style=for-the-badge&logo=powershell&logoColor=00FF9C"><br>
+<img src="https://img.shields.io/badge/monero-000000.svg?style=for-the-badge&logo=monero&logoColor=00FF9C"><br>
+<img src="https://img.shields.io/badge/tor-000000.svg?style=for-the-badge&logo=tor-project&logoColor=00FF9C"><br>
+<img src="https://img.shields.io/badge/i2p-000000.svg?style=for-the-badge&logo=i2p&logoColor=00FF9C"><br>
 </td>
 </tr>
 </table>
